@@ -1,0 +1,28 @@
+{
+  "sample_rate": 48000,
+  "block_size": 512,
+  "sfizz_bin": "sfizz_render",
+  "peak_ceiling_db": -0.3,
+  "output_subtype": "PCM_24",
+  "use_eot": false,
+  "sfz_kits": {
+    "drums": "coagulate/sfz_kits/drums.sfz",
+    "bass": "coagulate/sfz_kits/bass.sfz",
+    "other": "coagulate/sfz_kits/other.sfz"
+  },
+  "gains": {
+    "vocals": 1.0,
+    "drums": 0.9,
+    "bass": 0.85,
+    "other": 0.75
+  },
+  "paths": {
+    "input_dir": "coagulate/input",
+    "output_dir": "coagulate/output",
+    "sfz_kits_dir": "coagulate/sfz_kits"
+  },
+  "mode_b": {
+    "enabled": false,
+    "notes": "Reserved for optional Strangelet Lab Mode B hooks (hardware.py, splitter.py, trigger.py, gold_path.py). Mode A Lite never imports PyTorch, CUDA, or Demucs."
+  }
+}

@@ -1,0 +1,8 @@
+# Strangelet Coagulate — Mode A Lite (Standalone SFZ Renderer)
+# Minimal dependencies only. Does NOT require PyTorch, CUDA, Demucs, or Basic Pitch.
+# Also requires the `sfizz_render` CLI binary on PATH (or configured via config.json).
+numpy>=1.24.0
+soundfile>=0.12.1
+
+# Optional Mode B (Full Strangelet Lab auto-splitting & MIDI extraction) is kept separate:
+#   demucs, basic-pitch, pedalboard, torch
